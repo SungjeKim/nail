@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2025 F/W 네일 트렌드 인포그래픽</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap');
+        
+        :root {
+            --color-primary: #1a1a1a;
+            --color-secondary: #4a4a4a;
+            --color-accent: #ff4081;
+            --color-bg: #f9f9f9;
+            --color-card-bg: #ffffff;
+            --color-border: #e0e0e0;
+            --font-main: 'Nanum Gothic', sans-serif;
+        }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--color-bg);
+            color: var(--color-primary);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            width: 100%;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .header {
+            width: 100%;
+            text-align: center;
+            padding: 40px 20px;
+            margin-bottom: 20px;
+            background-color: var(--color-card-bg);
+            border-bottom: 5px solid var(--color-accent);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            font-weight: 800;
+            color: var(--color-primary);
+            margin: 0 0 10px 0;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            color: var(--color-secondary);
+        }
+
+        .trend-card {
+            background-color: var(--color-card-bg);
+            border: 1px solid var(--color-border);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .trend-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .card-header {
+            background-color: var(--color-accent);
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+        }
+
+        .card-header h2 {
+            margin: 0;
+            font-size: 1.5em;
+            font-weight: 700;
+        }
+
+        .card-body {
+            padding: 20px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .card-body h3 {
+            font-size: 1.2em;
+            color: var(--color-primary);
+            margin-top: 0;
+            margin-bottom: 10px;
+            border-bottom: 2px solid var(--color-border);
+            padding-bottom: 5px;
+        }
+
+        .card-body p, .card-body ul {
+            margin: 0 0 15px 0;
+            color: var(--color-secondary);
+        }
+
+        .card-body ul {
+            padding-left: 20px;
+            list-style: none;
+            margin: 0;
+        }
+
+        .card-body li {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 5px;
+        }
+
+        .card-body li::before {
+            content: '•';
+            color: var(--color-accent);
+            position: absolute;
+            left: 0;
+            font-weight: 800;
+        }
+
+        .point-title {
+            font-weight: 700;
+            color: var(--color-primary);
+        }
+
+        .guide-section {
+            width: 100%;
+            max-width: 1200px;
+            margin-top: 40px;
+            padding: 30px;
+            background-color: var(--color-card-bg);
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+
+        .guide-section h2 {
+            text-align: center;
+            font-size: 2em;
+            color: var(--color-primary);
+            margin-bottom: 20px;
+            border-bottom: 3px solid var(--color-border);
+            padding-bottom: 10px;
+        }
+
+        .guide-flex {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            gap: 20px;
+        }
+
+        .guide-item {
+            flex: 1 1 300px;
+            background-color: #f0f0f0;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+        }
+
+        .guide-item h3 {
+            color: var(--color-accent);
+            margin-top: 0;
+            font-size: 1.1em;
+        }
+
+        .guide-item ul {
+            margin: 0;
+            padding-left: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>2025 F/W 네일 트렌드 가이드</h1>
+        <p>글로벌 인플루언서 & 살롱 트렌드를 담은 가을/겨울 네일 디자인 5선</p>
+    </div>
+
+    <div class="container">
+        
+        <div class="trend-card">
+            <div class="card-header">
+                <h2>1. 도쿄 마그넷 베일</h2>
+            </div>
+            <div class="card-body">
+                <h3>컨셉</h3>
+                <p>누드-베이지 'BB크림 네일' 베이스에 <strong>플래시 마그넷(벨벳/캣아이)</strong>을 측면과 큐티클 라인에 얇게 흘려 '빛의 베일'을 만든 미니멀 글로우. 손끝에 초미니 펄/진주 파츠로 '코케트' 무드를 더했습니다.</p>
+                <h3>시술 포인트</h3>
+                <ul>
+                    <li><span class="point-title">길이/쉐입:</span> 쇼트~미디엄 아몬드/소프트 스퀘어</li>
+                    <li><span class="point-title">재료:</span> 반투명 누드 젤, 플래시 마그넷 젤, 펄 파츠</li>
+                    <li><span class="point-title">테크:</span> 마그넷 젤을 얇게 도포 후 '베일' 느낌 연출</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="trend-card">
+            <div class="card-header">
+                <h2>2. 스케반 크롬 참</h2>
+            </div>
+            <div class="card-body">
+                <h3>컨셉</h3>
+                <p>반투명 오라 베이스(핑크/옐로-그린) 위에 <strong>3D 크롬 젤 스터드·버블</strong>을 비대칭 배치하고, 얇은 메탈 체인/참으로 스트릿 무드를 강조한 디자인.</p>
+                <h3>시술 포인트</h3>
+                <ul>
+                    <li><span class="point-title">길이/쉐입:</span> 미디엄 롱 아몬드/포인트</li>
+                    <li><span class="point-title">재료:</span> 젤 오라 파우더, 3D 빌더젤, 크롬 파우더, 초경량 체인/참</li>
+                    <li><span class="point-title">테크:</span> 3D 빌더젤로 스컬프팅 후 크롬 파우더로 메탈릭 감 부여</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="trend-card">
+            <div class="card-header">
+                <h2>3. 파티 플래시 글로우 프렌치</h2>
+            </div>
+            <div class="card-body">
+                <h3>컨셉</h3>
+                <p>리버스 프렌치 라인만 따라 <strong>플래시 글로우</strong>를 입히고, 경계는 얇은 크롬 라인으로 마감. 조명/플래시에 반응해 '야간에만 반짝이는 프렌치'입니다.</p>
+                <h3>시술 포인트</h3>
+                <ul>
+                    <li><span class="point-title">길이/쉐입:</span> 쇼트~미디엄 스퀘어/스퀘오벌</li>
+                    <li><span class="point-title">재료:</span> 플래시 글리터 젤, 초미세 크롬 라이너, 빌더 젤</li>
+                    <li><span class="point-title">테크:</span> 빌더 젤로 라인 교정 후 플래시 젤 채우기</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="trend-card">
+            <div class="card-header">
+                <h2>4. 모스크바 오일슬릭 캣아이</h2>
+            </div>
+            <div class="card-body">
+                <h3>컨셉</h3>
+                <p>러시안 매니큐어로 정교하게 정리된 큐티클 라인과 <strong>오일슬릭 톤(보라-청록-청자)</strong> 캣아이 그래디언트의 조합. 광원에 따라 유막이 미끄러지는 듯한 금속감이 특징입니다.</p>
+                <h3>시술 포인트</h3>
+                <ul>
+                    <li><span class="point-title">길이/쉐입:</span> 미디엄 롱 아몬드</li>
+                    <li><span class="point-title">재료:</span> 9D/멀티크롬 캣아이 젤, 이중 마그넷, 미러 탑</li>
+                    <li><span class="point-title">테크:</span> e-file로 큐티클 정교 정리 후 이중 마그넷으로 입체감 형성</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="trend-card">
+            <div class="card-header">
+                <h2>5. 러시안 오라 컨투어</h2>
+            </div>
+            <div class="card-body">
+                <h3>컨셉</h3>
+                <p><strong>'토스티드 피치-코퍼' 톤</strong>을 얇게 깔고, 중앙에 오라 그라데이션을 블러 처리. 프리엣지에 초슬림 컨투어 프렌치를 얹는 하이엔드 미니멀 디자인입니다.</p>
+                <h3>시술 포인트</h3>
+                <ul>
+                    <li><span class="point-title">길이/쉐입:</span> 쇼트~미디엄 스퀘오벌</li>
+                    <li><span class="point-title">재료:</span> 피치-코퍼 젤, 오라 스펀지/에어브러시, 울트라씬 라이너 젤</li>
+                    <li><span class="point-title">테크:</span> 오라 블러 기법과 정교한 초슬림 라인 컨트롤</li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="guide-section">
+        <h2>살롱 운영 가이드</h2>
+        <div class="guide-flex">
+            <div class="guide-item">
+                <h3>포트폴리오 촬영 팁</h3>
+                <ul>
+                    <li><strong>#1, #5:</strong> 자연광 또는 소프트박스 조명으로 부드러운 느낌 강조</li>
+                    <li><strong>#3, #4:</strong> 플래시/직광 컷을 추가하여 반짝임 효과 부각</li>
+                </ul>
+            </div>
+            <div class="guide-item">
+                <h3>업셀(Up-sell) 구간</h3>
+                <ul>
+                    <li><strong>#2:</strong> 하드웨어(체인/참) 추가 +₩10,000~20,000</li>
+                    <li><strong>#3:</strong> 플래시 글로우 피그먼트 추가 +₩10,000</li>
+                    <li><strong>#4:</strong> 9D 멀티크롬 젤 추가 +₩10,000~15,000</li>
+                </ul>
+            </div>
+            <div class="guide-item">
+                <h3>타깃 고객 매칭</h3>
+                <ul>
+                    <li><strong>데일리/오피스:</strong> #1, #5 (미니멀하고 고급스러운 무드)</li>
+                    <li><strong>화보/이벤트/나이트:</strong> #2, #3 (개성 있고 시선 집중 효과)</li>
+                    <li><strong>트렌드-러시안 테크 어필:</strong> #4 (정교한 시술력을 보여주는 디자인)</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
